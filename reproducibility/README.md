@@ -7,9 +7,10 @@ inputs, see `/data_prep` at the repository root.
 
 ## Quick start
 
-This package presumes the raw data described in `/data_prep` is already
-present at the paths that document specifies; it is not included in this
-repository. With that in place, run from the repository root:
+The analysis-ready inputs this package reads are included in the
+repository at the paths `/data_prep` specifies; run
+`bash data_prep/verify_checksums.sh` to confirm them. Raw source archives
+are not included. Run from the repository root:
 
 ```
 Rscript reproducibility/run_pipeline.R
@@ -68,8 +69,8 @@ The shared inputs read by every script, at the paths expected:
 | `code/shared_data/epci_communes_banatic.csv` | see `/data_prep` | intercommunality membership (BANATIC) |
 
 Steps 13-14 additionally require
-`data/BPE_adisp/derived/*_by_commune_year.csv`, located in the top-level
-`data/` directory outside this repository. See `/data_prep/README.md` for
+`data/BPE_adisp/derived/*_by_commune_year.csv`, included in this
+repository under the top-level `data/` directory. See `/data_prep/README.md` for
 the construction of these files and the remaining gap in that chain.
 
 ## Contents of `reference_output/`
@@ -239,7 +240,7 @@ once at the top of the script; reruns should be numerically identical,
 not merely similar.
 
 **7. Steps 13-14 require `data/BPE_adisp/derived/*_by_commune_year.csv`**,
-located in the top-level `data/` directory outside this repository. The
+included in this repository under the top-level `data/` directory. The
 transform from raw BPE archives to `data/BPE_adisp/labeled/` is not yet
 scripted here (BPE is open data; see `/data_prep/README.md`). The
 subsequent transform from `labeled/` to `derived/` is implemented in

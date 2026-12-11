@@ -1,6 +1,9 @@
 # Raw/large data -- not meant for this code repo. See /data_prep for
 # where to download each of these and how they're cleaned.
-data/BPE_adisp/
+data/BPE_adisp/*
+!data/BPE_adisp/derived/
+data/BPE_adisp/derived/*
+!data/BPE_adisp/derived/*_by_commune_year.csv
 data/RNE/
 data/rne_archives/
 data/wind/
@@ -15,7 +18,10 @@ data/2.installations/
 data/3.installationsEn/
 data/geo/*.geojson
 election_data/data_quentin/2026/raw/
-election_data/data_quentin/2026/insee_raw/
+election_data/data_quentin/2026/insee_raw/*
+!election_data/data_quentin/2026/insee_raw/comparateur/
+election_data/data_quentin/2026/insee_raw/comparateur/*
+!election_data/data_quentin/2026/insee_raw/comparateur/base_cc_comparateur.csv
 election_data/data_quentin/elections_municipales_clean.csv/
 phase_2/dataprod/*.gpkg
 phase_2/dataprod/*.qgz

@@ -5,9 +5,12 @@ political effects of communes that build or plan wind farms.
 
 ## Reproducing the tables
 
-Raw data is not included in this repository and must be obtained first;
-see `/data_prep` for sources, fetch scripts, and checksums. Once the raw
-data is in place:
+The frozen analysis inputs (the files listed in
+`data_prep/checksums.sha256`, plus `election_data/VariablesY/variableY.csv`
+and a few reference tables) are included in this repository, so a fresh
+clone can run the pipeline directly. Large raw source archives are not
+included; see `/data_prep` for sources, fetch scripts, and checksums. To
+run:
 
 ```
 git clone <this repo>
