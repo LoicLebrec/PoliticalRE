@@ -49,3 +49,75 @@ __pycache__/
 #   data/BPE_adisp/labeled/bpe{08,14,20}_ensemble_labeled.csv
 #   data/BPE_adisp/bpe2025/DS_BPE_CSV_FR.zip
 #   election_data/data_quentin/2026/insee_raw/filosofi*/... (4 files)
+
+# Local-only material: side projects, scratch work, archives, slides,
+# editor settings, pipeline figure output, and raw/intermediate data not
+# read by reproducibility/run_pipeline.R. Kept on disk, hidden from git.
+/ M .gitignore
+/.vscode/
+/_archive/
+/archives/
+/code/callaway_santanna/figures/
+/code/control_group_new.csv
+/code/descriptive/figures/
+/code/figures/
+/code/heckman/figures/
+/code/robustness/figures/
+/code/twfe/figures/
+/data/1.commune/
+/data/cog_commune_2024.csv
+/data/cog_mvt_commune_2024.csv
+/data/communes_adjacentes.csv
+/data/communes_adjacentes_clean.csv
+/data/enquetes/
+/data/parceolien/Aerogenerateur.csv
+/data/parceolien/fetch_georisques_icpe.py
+/data/parceolien/georisques_icpe_documents.csv
+/data/parceolien/georisques_icpe_wind.csv
+/data/parceolien/parc_bloques_detail.csv
+/data/parceolien/parc_bloques_par_annee.csv
+/data/parceolien/parc_status_jalons.py
+/data/parceolien/parc_status_summary.csv
+/data/parceolien/postelivraison.csv
+/data/parceolien/registre-national-eolie.csv
+/data/politique/
+/data/uu2020_communes.csv
+/election_data/VariablesY/enrich_variableY.py
+/election_data/VariablesY/variableY_enriched.csv
+/election_data/VariablesY/variableY_slides.tex
+/election_data/data_quentin/2026/build_maires_rne_2026.R
+/election_data/data_quentin/2026/build_sociodemo_2026.R
+/election_data/data_quentin/2026/elecmaj2026/leg2024comm.csv
+/election_data/data_quentin/2026/elecmaj2026/leg2024comm_participation.csv
+/election_data/data_quentin/2026/output_2026/
+/election_data/data_quentin/2026/processed/candidats_2026_long.csv
+/election_data/data_quentin/2026/processed/elus_2026.csv
+/election_data/data_quentin/2026/processed/maires_entrant_2026.csv
+/election_data/data_quentin/2026/processed/participation_2026.csv
+/election_data/data_quentin/2026/processed/participation_2026_comm.csv
+/election_data/data_quentin/2026/processed/reconduction_rne_officiel_2026.csv
+/election_data/data_quentin/2026/processed/sociodemo_2026.csv
+/election_data/data_quentin/2026/processed/sortant_entrant_2026.csv
+/election_data/data_quentin/2026/processed/sortant_entrant_rne_2026.csv
+/election_data/data_quentin/2026/processed/summary_2026.csv
+/election_data/data_quentin/2026/rne/
+/election_data/data_quentin/2026/sociomaj2026/
+/election_data/data_quentin/Archive/
+/election_data/data_quentin/couplage_maire_election.ipynb
+/election_data/data_quentin/data_graphs/
+/election_data/data_quentin/maires_election_250125.csv/__MACOSX/
+/election_data/data_quentin/maires_election_250125.csv/data_cleaning_slides.tex
+/election_data/data_quentin/maires_election_250125.csv/maires_election_250125.csv
+/election_data/data_quentin/maires_entrantsortant_all_250124.csv
+/election_data/data_quentin/nb_listes_par_commune.csv
+/jurisprudence_eolien_full.csv
+/memory/
+/opendata_decisions_ENR.csv
+/outputs/
+/phase3/
+/phase_1/
+/phase_2/
+/presentations/
+/scripts/
+/simple_regression/
+/stats_des/
