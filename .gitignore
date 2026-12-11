@@ -42,3 +42,10 @@ phase_2/dataprod/*.qgz
 *.log
 *.synctex.gz
 __pycache__/
+
+# Pipeline inputs force-added despite the rules above (git add -f); they
+# stay tracked regardless. Found by tracing a full run of
+# reproducibility/run_pipeline.R:
+#   data/BPE_adisp/labeled/bpe{08,14,20}_ensemble_labeled.csv
+#   data/BPE_adisp/bpe2025/DS_BPE_CSV_FR.zip
+#   election_data/data_quentin/2026/insee_raw/filosofi*/... (4 files)
